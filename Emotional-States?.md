@@ -1,5 +1,3 @@
-DeSmarts
-
 - Scenarios
   - Alex decides to commit suicide
   - Alex decides to stop eating cookies cause he's getting fat
