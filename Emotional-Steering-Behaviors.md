@@ -1,5 +1,3 @@
-Demote
-
 - Research
   - Think of emotions as an n-dimensional space.
   - Build steering behaviors to move around the n-dimensional space, these won't return the force to move, instead it will return the desired velocity through emotional space.
